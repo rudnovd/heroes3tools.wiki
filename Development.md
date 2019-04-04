@@ -5,3 +5,5 @@
 1. Install all dependencies `npm install`.
 1. Start development build `npm run serve`.
 1. Open http://localhost:8080.
+
+**[How to contribute changes in this repository](https://github.com/rudnovd/heroes3-damage-calculator/wiki/Contribute)**
